@@ -1,0 +1,52 @@
+{
+  "telemetry_path": "data/sphy_coriolis_300_frames.json",
+  "external_csv_path": "data/ndbc_41046.csv",
+  "telemetry_sha256": "c10b94f942231c0dca611506291d7407a16c8d21b92de1e973d746ab451b5a5a",
+  "external_csv_sha256": "f316d4ff8fbd4eefd8d5104679b37fd5a35ae5911b9a8e9dbf2fa749c5c45a18",
+  "frames_count": 300,
+  "external_samples": 300,
+  "fields": {
+    "phase_entropy": {
+      "min": 0.0016736,
+      "max": 0.0016736,
+      "constant_across_window": true,
+      "pearson_vs_wspd": null,
+      "rmse_norm_vs_wspd": 0.183853
+    },
+    "poynting_magnitude": {
+      "min": 3.31662479,
+      "max": 3.31662479,
+      "constant_across_window": true,
+      "pearson_vs_wspd": null,
+      "rmse_norm_vs_wspd": 0.183853
+    },
+    "effective_temperature": {
+      "min": 0.84852814,
+      "max": 0.84852814,
+      "constant_across_window": true,
+      "pearson_vs_wspd": null,
+      "rmse_norm_vs_wspd": 0.183853
+    },
+    "thermal_noise_rejected": {
+      "min": -1.29068071,
+      "max": 1.34892705,
+      "constant_across_window": false,
+      "pearson_vs_wspd": 0.023711,
+      "rmse_norm_vs_wspd": 0.244607
+    },
+    "coherence_index": {
+      "min": 0.999999,
+      "max": 0.999999,
+      "constant_across_window": true,
+      "pearson_vs_wspd": null,
+      "rmse_norm_vs_wspd": 0.183853
+    },
+    "variance_index": {
+      "min": 0.0001,
+      "max": 0.0001,
+      "constant_across_window": true,
+      "pearson_vs_wspd": null,
+      "rmse_norm_vs_wspd": 0.183853
+    }
+  }
+}
